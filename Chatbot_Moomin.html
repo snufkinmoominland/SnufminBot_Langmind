@@ -194,55 +194,59 @@
 
     <!-- ==================================================================== -->
     <!-- ==================================================================== -->
-    <!-- [จุดวาง EMBED CODE แบบ <iframe> ของ LANGMIND]                        -->
-    <!-- หากต้องการฝังหน้าแชท LangMind แบบ Inline หรือ Modal Iframe:           -->
-    <!-- 1) นำแท็ก <iframe src="YOUR_LANGMIND_URL" ...></iframe> มาวางแทนที่   -->
-    <!--    กล่องข้อความตัวอย่างภายใน #langmind-iframe-slot ด้านล่างนี้        -->
-    <!-- 2) หากใช้แบบ Floating <script> Widget แทน ให้ข้ามส่วนนี้ไปวางด้านล่าง -->
+    <!-- [การเชื่อมต่อ LANGMIND CHAT]                                          -->
+    <!-- เชื่อมต่อกับลิงก์สาธารณะ:                                              -->
+    <!-- https://langmind.in.th/public/agents/6efcb8f6-33d9-454c-867d-cee3e76835aa/chat -->
+    <!-- หมายเหตุ: langmind.in.th ตั้งค่า X-Frame-Options: SAMEORIGIN จึงฝัง  -->
+    <!-- แบบ <iframe> ข้ามโดเมนไม่ได้ ปุ่ม "เริ่มคุยกับ Moomin" จึงเปิดแชทในแท็บใหม่ -->
+    <!-- พร้อมคัดลอกคำถามที่พิมพ์ไว้ให้อัตโนมัติ (หรือวาง <script> Widget ด้านล่าง) -->
     <!-- ==================================================================== -->
     <!-- ==================================================================== -->
     <section
-      id="langmind-iframe-container"
-      class="hidden w-full max-w-3xl mt-6 bg-white rounded-3xl border border-slate-200 shadow-[0_20px_50px_rgba(15,42,95,0.10)] overflow-hidden text-left transition-all"
+      id="langmind-status-card"
+      class="hidden w-full max-w-2xl mt-5 bg-white rounded-2xl border border-blue-200/80 shadow-[0_12px_35px_rgba(15,42,95,0.08)] px-5 py-4 text-left transition-all"
     >
-      <!-- Header ของกล่องแชท -->
-      <div class="px-5 py-3.5 bg-slate-50 border-b border-slate-200/80 flex items-center justify-between">
-        <div class="flex items-center gap-2.5">
-          <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
-          <span class="text-sm font-semibold text-slate-800">Moomin AI Assistant (LangMind)</span>
-        </div>
-        <button
-          type="button"
-          onclick="toggleLangmindPanel(false)"
-          class="text-xs text-slate-400 hover:text-slate-700 px-2 py-1 rounded-lg hover:bg-slate-200/60 transition-colors cursor-pointer"
-        >
-          ปิดหน้าต่าง ✕
-        </button>
-      </div>
-
-      <!-- พื้นที่สำหรับวาง <iframe> ของ LangMind -->
-      <div id="langmind-iframe-slot" class="w-full h-[520px] bg-slate-50/50 flex items-center justify-center p-6">
-
-        <!-- >>> วาง <iframe src="YOUR_LANGMIND_EMBED_URL" class="w-full h-full border-0"></iframe> ตรงนี้ <<< -->
-        <div class="text-center max-w-md space-y-2.5">
-          <div class="w-11 h-11 rounded-2xl bg-blue-50 text-moomin-navy mx-auto flex items-center justify-center">
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
-            </svg>
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="space-y-1">
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+            <span class="text-sm font-semibold text-slate-800">เปิดห้องแชท Moomin บน LangMind แล้ว</span>
           </div>
-          <p class="text-sm font-medium text-slate-700">
-            พื้นที่สำหรับ LangMind Chat Embed
-          </p>
-          <p id="preview-user-query" class="text-xs text-blue-700 bg-blue-50 px-3 py-1.5 rounded-lg hidden"></p>
-          <p class="text-xs text-slate-500 leading-relaxed">
-            นำโค้ด <code class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-700">&lt;iframe&gt;</code> ของ LangMind มาวางใน
-            <code class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-700">#langmind-iframe-slot</code>
-            หรือวาง <code class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-700">&lt;script&gt;</code> Widget ที่ด้านล่างของไฟล์ HTML
+          <p id="preview-user-query" class="text-xs text-blue-800 bg-blue-50 px-2.5 py-1 rounded-lg hidden"></p>
+          <p id="clipboard-hint" class="text-xs text-slate-500 hidden">
+            คัดลอกคำถามไว้ใน Clipboard แล้ว สามารถกดวาง (Ctrl+V) ในหน้าแชทได้ทันที
           </p>
         </div>
 
+        <div class="flex items-center gap-2 shrink-0">
+          <a
+            id="langmind-direct-link"
+            href="https://langmind.in.th/public/agents/6efcb8f6-33d9-454c-867d-cee3e76835aa/chat"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 bg-moomin-navy hover:bg-moomin-navyHover text-white text-xs font-medium px-4 py-2 rounded-full transition-colors"
+          >
+            <span>เปิดหน้าแชท</span>
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+          </a>
+          <button
+            type="button"
+            onclick="toggleLangmindStatus(false)"
+            class="text-xs text-slate-400 hover:text-slate-700 px-2 py-1.5 rounded-lg hover:bg-slate-100 transition-colors cursor-pointer"
+            aria-label="ปิดการแจ้งเตือน"
+          >
+            ✕
+          </button>
+        </div>
       </div>
     </section>
+
+    <!-- [จุดวาง EMBED CODE แบบ <iframe> ในอนาคต หาก LangMind รองรับ Cross-Origin] -->
+    <!-- <div id="langmind-iframe-slot"> ... </div> -->
 
   </main>
 
@@ -255,17 +259,20 @@
   <!-- INTERACTION SCRIPT: จัดการปุ่ม "เริ่มคุยกับ Moomin"                     -->
   <!-- ====================================================================== -->
   <script>
+    const LANGMIND_CHAT_URL =
+      'https://langmind.in.th/public/agents/6efcb8f6-33d9-454c-867d-cee3e76835aa/chat';
+
     const chatForm = document.getElementById('moomin-chat-form');
     const promptInput = document.getElementById('user-prompt-input');
-    const iframeContainer = document.getElementById('langmind-iframe-container');
+    const statusCard = document.getElementById('langmind-status-card');
     const previewQuery = document.getElementById('preview-user-query');
+    const clipboardHint = document.getElementById('clipboard-hint');
 
-    function toggleLangmindPanel(show) {
+    function toggleLangmindStatus(show) {
       if (show) {
-        iframeContainer.classList.remove('hidden');
-        iframeContainer.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        statusCard.classList.remove('hidden');
       } else {
-        iframeContainer.classList.add('hidden');
+        statusCard.classList.add('hidden');
       }
     }
 
@@ -276,18 +283,32 @@
       if (message) {
         previewQuery.textContent = 'คำถามของคุณ: "' + message + '"';
         previewQuery.classList.remove('hidden');
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(message).then(
+            function () {
+              clipboardHint.classList.remove('hidden');
+            },
+            function () {
+              clipboardHint.classList.add('hidden');
+            }
+          );
+        }
       } else {
         previewQuery.classList.add('hidden');
+        clipboardHint.classList.add('hidden');
       }
 
-      // 1) เปิดกล่อง LangMind Iframe (หากใช้ Embed แบบ iframe)
-      toggleLangmindPanel(true);
+      // แสดงการ์ดสถานะพร้อมลิงก์เปิดซ้ำ (กรณีเบราว์เซอร์บล็อกป๊อปอัป)
+      toggleLangmindStatus(true);
 
-      // 2) หากใช้ LangMind แบบ <script> Floating Widget ที่รองรับการเปิดผ่าน JS API:
-      //    สามารถเรียกคำสั่งเปิด Widget ของ LangMind ได้ที่นี่ เช่น:
-      //    if (window.LangMind && typeof window.LangMind.open === 'function') {
-      //      window.LangMind.open(message);
-      //    }
+      // เปิดหน้าแชทสาธารณะของ Moomin บน LangMind ในแท็บใหม่
+      window.open(LANGMIND_CHAT_URL, '_blank', 'noopener,noreferrer');
+
+      // หากภายหลังได้โค้ด <script> Floating Widget จากเมนู "ช่องทาง" สามารถเรียกใช้ที่นี่ได้
+      // if (window.LangMind && typeof window.LangMind.open === 'function') {
+      //   window.LangMind.open(message);
+      // }
     });
   </script>
 
