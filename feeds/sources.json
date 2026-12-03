@@ -20,7 +20,7 @@
     "name": "Xenospectrum",
     "group": "green",
     "web_url": "https://xenospectrum.com/en/",
-    "feed_url": "https://xenospectrum.com/en/feed/",
+    "feed_url": "https://news.google.com/rss/search?q=site:xenospectrum.com/en",
     "type": "rss"
   },
   {
@@ -52,15 +52,16 @@
     "name": "AFR Tech",
     "group": "green",
     "web_url": "https://www.afr.com/technology",
-    "feed_url": "https://www.afr.com/rss/technology",
-    "type": "rss"
+    "feed_url": "https://www.afr.com/technology",
+    "type": "html_links",
+    "link_pattern": "/technology/"
   },
   {
     "id": 8,
     "name": "Nippon Tech",
     "group": "green",
     "web_url": "https://www.nippon.com/en/technology/",
-    "feed_url": "https://www.nippon.com/en/technology/rss.xml",
+    "feed_url": "https://news.google.com/rss/search?q=site:nippon.com+technology",
     "type": "rss"
   },
   {
@@ -149,8 +150,9 @@
     "name": "SL Cyber",
     "group": "green",
     "web_url": "https://www.slcyber.io/news",
-    "feed_url": "https://www.slcyber.io/feed",
-    "type": "rss"
+    "feed_url": "https://www.slcyber.io/news",
+    "type": "html_links",
+    "link_pattern": "/news/"
   },
   {
     "id": 20,
@@ -173,7 +175,7 @@
     "name": "Data Centre Magazine",
     "group": "green",
     "web_url": "https://datacentremagazine.com/news",
-    "feed_url": "https://datacentremagazine.com/rss",
+    "feed_url": "https://news.google.com/rss/search?q=site:datacentremagazine.com",
     "type": "rss"
   },
   {
@@ -281,7 +283,7 @@
     "name": "Splunk Security",
     "group": "blue",
     "web_url": "https://www.splunk.com/en_us/blog/security.html",
-    "feed_url": "https://www.splunk.com/en_us/blog/security.atom.xml",
+    "feed_url": "https://news.google.com/rss/search?q=site:splunk.com/en_us/blog/security",
     "type": "rss"
   },
   {
@@ -329,7 +331,7 @@
     "name": "Gecko Security",
     "group": "blue",
     "web_url": "https://www.gecko.security/blog",
-    "feed_url": "https://www.gecko.security/blog/rss.xml",
+    "feed_url": "https://news.google.com/rss/search?q=site:gecko.security",
     "type": "rss"
   },
   {
@@ -337,23 +339,25 @@
     "name": "StepSecurity",
     "group": "blue",
     "web_url": "https://www.stepsecurity.io/blog",
-    "feed_url": "https://www.stepsecurity.io/blog/feed.xml",
-    "type": "rss"
+    "feed_url": "https://www.stepsecurity.io/blog",
+    "type": "html_links",
+    "link_pattern": "/blog/"
   },
   {
     "id": 43,
     "name": "DMARCly",
     "group": "blue",
     "web_url": "https://dmarcly.com/blog/",
-    "feed_url": "https://dmarcly.com/blog/rss.xml",
-    "type": "rss"
+    "feed_url": "https://dmarcly.com/blog/",
+    "type": "html_links",
+    "link_pattern": "/blog/"
   },
   {
     "id": 44,
     "name": "SecurityScorecard",
     "group": "blue",
     "web_url": "https://securityscorecard.com/blog/#list",
-    "feed_url": "https://securityscorecard.com/blog/feed/",
+    "feed_url": "https://securityscorecard.com/feed/",
     "type": "rss"
   },
   {
@@ -369,7 +373,7 @@
     "name": "Algomox",
     "group": "blue",
     "web_url": "https://www.algomox.com/resources/blog/",
-    "feed_url": "https://www.algomox.com/feed/",
+    "feed_url": "https://news.google.com/rss/search?q=site:algomox.com",
     "type": "rss"
   },
   {
@@ -377,15 +381,16 @@
     "name": "HawkTrace",
     "group": "blue",
     "web_url": "https://hawktrace.com/blog/",
-    "feed_url": "https://hawktrace.com/blog/feed/",
-    "type": "rss"
+    "feed_url": "https://hawktrace.com/blog/",
+    "type": "html_links",
+    "link_pattern": "/blog/"
   },
   {
     "id": 48,
     "name": "Detection FYI",
     "group": "blue",
     "web_url": "https://detection.fyi/",
-    "feed_url": "https://detection.fyi/feed.xml",
+    "feed_url": "https://detection.fyi/index.xml",
     "type": "rss"
   },
   {
