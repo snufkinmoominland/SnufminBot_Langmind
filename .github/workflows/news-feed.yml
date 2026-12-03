@@ -1,0 +1,48 @@
+name: Moomin SEC 3-Hour Cyber News Feed
+
+on:
+  schedule:
+    # Run every 3 hours (UTC)
+    - cron: '0 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: moomin-sec-news-feed
+  cancel-in-progress: false
+
+jobs:
+  fetch-and-post:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r feeds/requirements.txt
+
+      - name: Fetch 53 sources and post to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ vars.TELEGRAM_CHAT_ID || '@SnufminRobot' }}
+          LANGMIND_WEBHOOK_URL: ${{ secrets.LANGMIND_WEBHOOK_URL }}
+          MAX_POSTS_PER_RUN: '8'
+        run: python feeds/feed_bot.py
+
+      - name: Commit updated deduplication cache
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet feeds/sent_cache.json; then
+            git add feeds/sent_cache.json
+            git commit -m "Update news feed deduplication cache"
+            git pull --rebase origin main
+            git push origin main
+          fi

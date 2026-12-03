@@ -1,0 +1,431 @@
+[
+  {
+    "id": 1,
+    "name": "Blognone",
+    "group": "green",
+    "web_url": "https://www.blognone.com/",
+    "feed_url": "https://www.blognone.com/atom.xml",
+    "type": "rss"
+  },
+  {
+    "id": 2,
+    "name": "Hacker News (YCombinator)",
+    "group": "green",
+    "web_url": "https://news.ycombinator.com/newest",
+    "feed_url": "https://news.ycombinator.com/rss",
+    "type": "rss"
+  },
+  {
+    "id": 3,
+    "name": "Xenospectrum",
+    "group": "green",
+    "web_url": "https://xenospectrum.com/en/",
+    "feed_url": "https://xenospectrum.com/en/feed/",
+    "type": "rss"
+  },
+  {
+    "id": 4,
+    "name": "KDnuggets News",
+    "group": "green",
+    "web_url": "https://www.kdnuggets.com/news/index.html",
+    "feed_url": "https://www.kdnuggets.com/feed",
+    "type": "rss"
+  },
+  {
+    "id": 5,
+    "name": "Dawn Tech",
+    "group": "green",
+    "web_url": "https://www.dawn.com/tech",
+    "feed_url": "https://www.dawn.com/feeds/tech",
+    "type": "rss"
+  },
+  {
+    "id": 6,
+    "name": "Reuters Tech",
+    "group": "green",
+    "web_url": "https://www.reuters.com/technology/",
+    "feed_url": "https://news.google.com/rss/search?q=site:reuters.com/technology",
+    "type": "rss"
+  },
+  {
+    "id": 7,
+    "name": "AFR Tech",
+    "group": "green",
+    "web_url": "https://www.afr.com/technology",
+    "feed_url": "https://www.afr.com/rss/technology",
+    "type": "rss"
+  },
+  {
+    "id": 8,
+    "name": "Nippon Tech",
+    "group": "green",
+    "web_url": "https://www.nippon.com/en/technology/",
+    "feed_url": "https://www.nippon.com/en/technology/rss.xml",
+    "type": "rss"
+  },
+  {
+    "id": 9,
+    "name": "The Register (Security)",
+    "group": "green",
+    "web_url": "https://www.theregister.com/security",
+    "feed_url": "https://www.theregister.com/security/headlines.atom",
+    "type": "rss"
+  },
+  {
+    "id": 10,
+    "name": "The Register (Software)",
+    "group": "green",
+    "web_url": "https://www.theregister.com/software",
+    "feed_url": "https://www.theregister.com/software/headlines.atom",
+    "type": "rss"
+  },
+  {
+    "id": 11,
+    "name": "Claude Blog (Anthropic)",
+    "group": "green",
+    "web_url": "https://claude.com/blog",
+    "feed_url": "https://claude.com/blog",
+    "type": "html_links",
+    "link_pattern": "/blog/"
+  },
+  {
+    "id": 12,
+    "name": "OpenAI Security",
+    "group": "green",
+    "web_url": "https://openai.com/news/security/",
+    "feed_url": "https://openai.com/news/rss.xml",
+    "type": "rss"
+  },
+  {
+    "id": 13,
+    "name": "React Blog",
+    "group": "green",
+    "web_url": "https://react.dev/blog",
+    "feed_url": "https://react.dev/rss.xml",
+    "type": "rss"
+  },
+  {
+    "id": 14,
+    "name": "SecurityWeek",
+    "group": "green",
+    "web_url": "https://www.securityweek.com/",
+    "feed_url": "https://feeds.feedburner.com/securityweek",
+    "type": "rss"
+  },
+  {
+    "id": 15,
+    "name": "Help Net Security",
+    "group": "green",
+    "web_url": "https://www.helpnetsecurity.com/view/news/",
+    "feed_url": "https://www.helpnetsecurity.com/feed/",
+    "type": "rss"
+  },
+  {
+    "id": 16,
+    "name": "Infosecurity Magazine",
+    "group": "green",
+    "web_url": "https://www.infosecurity-magazine.com/news/",
+    "feed_url": "https://www.infosecurity-magazine.com/rss/news/",
+    "type": "rss"
+  },
+  {
+    "id": 17,
+    "name": "CSO Online",
+    "group": "green",
+    "web_url": "https://www.csoonline.com/security/",
+    "feed_url": "https://www.csoonline.com/feed/",
+    "type": "rss"
+  },
+  {
+    "id": 18,
+    "name": "CPO Magazine (Scott Ikeda)",
+    "group": "green",
+    "web_url": "https://www.cpomagazine.com/author/scottikeda/",
+    "feed_url": "https://www.cpomagazine.com/author/scottikeda/feed/",
+    "type": "rss"
+  },
+  {
+    "id": 19,
+    "name": "SL Cyber",
+    "group": "green",
+    "web_url": "https://www.slcyber.io/news",
+    "feed_url": "https://www.slcyber.io/feed",
+    "type": "rss"
+  },
+  {
+    "id": 20,
+    "name": "Malwarebytes News",
+    "group": "green",
+    "web_url": "https://www.malwarebytes.com/blog/category/news",
+    "feed_url": "https://www.malwarebytes.com/blog/feed",
+    "type": "rss"
+  },
+  {
+    "id": 21,
+    "name": "Intsharing CyberXplore",
+    "group": "green",
+    "web_url": "https://intsharing.co/catagory/cyberxplore/",
+    "feed_url": "https://intsharing.co/catagory/cyberxplore/feed/",
+    "type": "rss"
+  },
+  {
+    "id": 22,
+    "name": "Data Centre Magazine",
+    "group": "green",
+    "web_url": "https://datacentremagazine.com/news",
+    "feed_url": "https://datacentremagazine.com/rss",
+    "type": "rss"
+  },
+  {
+    "id": 23,
+    "name": "CyberSecurityNews",
+    "group": "green",
+    "web_url": "https://cybersecuritynews.com/",
+    "feed_url": "https://cybersecuritynews.com/feed/",
+    "type": "rss"
+  },
+  {
+    "id": 24,
+    "name": "GBHackers on Security",
+    "group": "green",
+    "web_url": "https://gbhackers.com/",
+    "feed_url": "https://gbhackers.com/feed/",
+    "type": "rss"
+  },
+  {
+    "id": 25,
+    "name": "Cyberpress",
+    "group": "green",
+    "web_url": "https://cyberpress.org/",
+    "feed_url": "https://cyberpress.org/feed/",
+    "type": "rss"
+  },
+  {
+    "id": 26,
+    "name": "SecRSS (China Cyber Intel)",
+    "group": "green",
+    "web_url": "https://www.secrss.com/",
+    "feed_url": "https://www.secrss.com/",
+    "type": "html_links",
+    "link_pattern": "/articles/",
+    "translate_zh_th": true
+  },
+  {
+    "id": 27,
+    "name": "ThaiCERT",
+    "group": "blue",
+    "web_url": "https://www.thaicert.or.th/category/cybernews/",
+    "feed_url": "https://www.thaicert.or.th/feed/",
+    "type": "rss"
+  },
+  {
+    "id": 28,
+    "name": "สกมช. (THNCA Knowledge Sharing)",
+    "group": "blue",
+    "web_url": "https://www.thnca.or.th/our-services/cybersecurity-knowledge-sharing/",
+    "feed_url": "https://www.thnca.or.th/our-services/cybersecurity-knowledge-sharing/",
+    "type": "html_links",
+    "link_pattern": "thnca.or.th"
+  },
+  {
+    "id": 29,
+    "name": "สกมช. (NCSA Cyber Clinic)",
+    "group": "blue",
+    "web_url": "https://www.thnca.or.th/our-services/ncsa-cyber-clinic/",
+    "feed_url": "https://www.thnca.or.th/our-services/ncsa-cyber-clinic/",
+    "type": "html_links",
+    "link_pattern": "thnca.or.th"
+  },
+  {
+    "id": 30,
+    "name": "NIST ITL",
+    "group": "blue",
+    "web_url": "https://www.nist.gov/itl",
+    "feed_url": "https://www.nist.gov/news-events/cybersecurity/rss.xml",
+    "type": "rss"
+  },
+  {
+    "id": 31,
+    "name": "CIS Benchmarks (CISecurity)",
+    "group": "blue",
+    "web_url": "https://www.cisecurity.org/insights/blog",
+    "feed_url": "https://www.cisecurity.org/feed",
+    "type": "rss"
+  },
+  {
+    "id": 32,
+    "name": "FIRST",
+    "group": "blue",
+    "web_url": "https://www.first.org/blog/",
+    "feed_url": "https://www.first.org/blog/rss.xml",
+    "type": "rss"
+  },
+  {
+    "id": 33,
+    "name": "Cloudflare Blog",
+    "group": "blue",
+    "web_url": "https://blog.cloudflare.com/",
+    "feed_url": "https://blog.cloudflare.com/rss/",
+    "type": "rss"
+  },
+  {
+    "id": 34,
+    "name": "Google Cloud Blog",
+    "group": "blue",
+    "web_url": "https://cloud.google.com/blog/",
+    "feed_url": "https://cloud.google.com/blog/rss/",
+    "type": "rss"
+  },
+  {
+    "id": 35,
+    "name": "Splunk Security",
+    "group": "blue",
+    "web_url": "https://www.splunk.com/en_us/blog/security.html",
+    "feed_url": "https://www.splunk.com/en_us/blog/security.atom.xml",
+    "type": "rss"
+  },
+  {
+    "id": 36,
+    "name": "Aqua Security",
+    "group": "blue",
+    "web_url": "https://www.aquasec.com/blog/",
+    "feed_url": "https://blog.aquasec.com/rss.xml",
+    "type": "rss"
+  },
+  {
+    "id": 37,
+    "name": "Wiz Blog",
+    "group": "blue",
+    "web_url": "https://www.wiz.io/blog",
+    "feed_url": "https://www.wiz.io/blog/rss.xml",
+    "type": "rss"
+  },
+  {
+    "id": 38,
+    "name": "Snyk Blog",
+    "group": "blue",
+    "web_url": "https://snyk.io/blog/",
+    "feed_url": "https://snyk.io/blog/feed/",
+    "type": "rss"
+  },
+  {
+    "id": 39,
+    "name": "Aikido Blog",
+    "group": "blue",
+    "web_url": "https://www.aikido.dev/blog",
+    "feed_url": "https://www.aikido.dev/blog/rss.xml",
+    "type": "rss"
+  },
+  {
+    "id": 40,
+    "name": "Sysdig Blog",
+    "group": "blue",
+    "web_url": "https://www.sysdig.com/blog",
+    "feed_url": "https://sysdig.com/blog/feed/",
+    "type": "rss"
+  },
+  {
+    "id": 41,
+    "name": "Gecko Security",
+    "group": "blue",
+    "web_url": "https://www.gecko.security/blog",
+    "feed_url": "https://www.gecko.security/blog/rss.xml",
+    "type": "rss"
+  },
+  {
+    "id": 42,
+    "name": "StepSecurity",
+    "group": "blue",
+    "web_url": "https://www.stepsecurity.io/blog",
+    "feed_url": "https://www.stepsecurity.io/blog/feed.xml",
+    "type": "rss"
+  },
+  {
+    "id": 43,
+    "name": "DMARCly",
+    "group": "blue",
+    "web_url": "https://dmarcly.com/blog/",
+    "feed_url": "https://dmarcly.com/blog/rss.xml",
+    "type": "rss"
+  },
+  {
+    "id": 44,
+    "name": "SecurityScorecard",
+    "group": "blue",
+    "web_url": "https://securityscorecard.com/blog/#list",
+    "feed_url": "https://securityscorecard.com/blog/feed/",
+    "type": "rss"
+  },
+  {
+    "id": 45,
+    "name": "Expel Blog",
+    "group": "blue",
+    "web_url": "https://expel.com/blog/",
+    "feed_url": "https://expel.com/blog/feed/",
+    "type": "rss"
+  },
+  {
+    "id": 46,
+    "name": "Algomox",
+    "group": "blue",
+    "web_url": "https://www.algomox.com/resources/blog/",
+    "feed_url": "https://www.algomox.com/feed/",
+    "type": "rss"
+  },
+  {
+    "id": 47,
+    "name": "HawkTrace",
+    "group": "blue",
+    "web_url": "https://hawktrace.com/blog/",
+    "feed_url": "https://hawktrace.com/blog/feed/",
+    "type": "rss"
+  },
+  {
+    "id": 48,
+    "name": "Detection FYI",
+    "group": "blue",
+    "web_url": "https://detection.fyi/",
+    "feed_url": "https://detection.fyi/feed.xml",
+    "type": "rss"
+  },
+  {
+    "id": 49,
+    "name": "Blocks and Files",
+    "group": "blue",
+    "web_url": "https://www.blocksandfiles.com/",
+    "feed_url": "https://blocksandfiles.com/feed/",
+    "type": "rss"
+  },
+  {
+    "id": 50,
+    "name": "Socket.dev Blog",
+    "group": "blue",
+    "web_url": "https://socket.dev/blog",
+    "feed_url": "https://socket.dev/api/blog/feed.atom",
+    "type": "rss"
+  },
+  {
+    "id": 51,
+    "name": "SentinelOne Blog",
+    "group": "blue",
+    "web_url": "https://www.sentinelone.com/blog/",
+    "feed_url": "https://www.sentinelone.com/blog/feed/",
+    "type": "rss"
+  },
+  {
+    "id": 52,
+    "name": "CISA KEV Catalog",
+    "group": "blue",
+    "web_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "feed_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "type": "json_cisa"
+  },
+  {
+    "id": 53,
+    "name": "SANS ISC (Internet Storm Center)",
+    "group": "blue",
+    "web_url": "https://isc.sans.edu/",
+    "feed_url": "https://isc.sans.edu/rssfeed.xml",
+    "type": "rss"
+  }
+]
