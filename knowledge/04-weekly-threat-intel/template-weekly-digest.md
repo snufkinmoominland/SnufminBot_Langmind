@@ -1,17 +1,26 @@
+---
+category: weekly-threat-intel
+tags: [threat-intel, cve, cisa-kev, mitre-attack, weekly-digest]
+related:
+  - "[[ransomware-dfir-playbook]]"
+  - "[[network-log-triage]]"
+  - "[[owasp-llm-governance]]"
+---
+
 # Threat Intel Digest — สัปดาห์ที่ YYYY-WXX
 
 > คัดเลือกจากฟีดข่าว `@SnufminRobot` เพื่อเก็บเป็นองค์ความรู้ถาวรสำหรับ Moomin SEC RAG
 
-## 1. ช่องโหว่สำคัญ (Critical CVEs / CISA KEV)
+## 1. ช่องโหว่สำคัญประจำสัปดาห์ (Critical CVEs / CISA KEV)
 - **CVE-XXXX-XXXX** — *ผลิตภัณฑ์/ระบบที่ได้รับผลกระทบ:* ...
   - **กลไกการโจมตี:** ...
   - **แนวทางแก้ไข/ป้องกัน:** ...
 
-## 2. เคสภัยคุกคามและการโจมตีเด่น (Threat Campaigns)
+## 2. เคสภัยคุกคามและการโจมตีเด่นประจำสัปดาห์ (Threat Campaigns)
 - **ชื่อเหตุการณ์ / กลุ่มผู้โจมตี:** ...
   - **เทคนิคที่ใช้ (MITRE ATT&CK / TTPs):** ...
   - **สิ่งที่ Blue Team ควรตรวจเช็ก (IOCs / Detection):** ...
 
-## 3. ข่าวสาร AI Security & กฎหมายไทย
+## 3. ข่าวสาร AI Security & กฎหมายไทยประจำสัปดาห์
 - **ประเด็นสำคัญ:** ...
   - **ผลกระทบและการปรับใช้:** ...

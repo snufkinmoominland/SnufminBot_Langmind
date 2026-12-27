@@ -1,11 +1,20 @@
+---
+category: thai-cyber-law
+tags: [pdpa, data-breach, pdpc, 72-hours, privacy, ai-governance]
+related:
+  - "[[csa-2562-overview]]"
+  - "[[ransomware-dfir-playbook]]"
+  - "[[owasp-llm-governance]]"
+---
+
 # พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA) — Incident & Breach Checklist
 
-## 1. บทบาทหลักภายใต้ PDPA
+## 1. บทบาทหลักภายใต้กฎหมาย PDPA
 - **เจ้าของข้อมูลส่วนบุคคล (Data Subject):** บุคคลธรรมดาที่เป็นเจ้าของข้อมูล
 - **ผู้ควบคุมข้อมูลส่วนบุคคล (Data Controller):** ผู้มีอำนาจตัดสินใจเกี่ยวกับการเก็บรวบรวม ใช้ หรือเปิดเผยข้อมูลส่วนบุคคล
 - **ผู้ประมวลผลข้อมูลส่วนบุคคล (Data Processor):** ผู้ดำเนินการเกี่ยวกับข้อมูลส่วนบุคคลตามคำสั่งของ Data Controller
 
-## 2. ขั้นตอนรับมือเมื่อเกิดเหตุข้อมูลรั่วไหล (Data Breach Dot-to-Dot)
+## 2. ขั้นตอนรับมือเหตุข้อมูลรั่วไหลตาม PDPA (Data Breach Dot-to-Dot)
 1. **ควบคุมเหตุและประเมินขอบเขตทันที (Contain & Triage):**
    - ปิดช่องทางที่ข้อมูลรั่วไหล ตัดการเข้าถึงที่ผิดปกติ และเก็บพยานหลักฐาน (Log / Snapshot)
    - ตรวจสอบว่าข้อมูลที่หลุดมี **ข้อมูลส่วนบุคคล** หรือ **ข้อมูลอ่อนไหว (Sensitive Data)** (เช่น ข้อมูลสุขภาพ ประวัติอาชญากรรม ไบโอเมตริกซ์) จำนวนกี่รายการ และกระทบใครบ้าง
@@ -16,8 +25,9 @@
 4. **สรุปบทเรียนและปรับมาตรการป้องกัน:**
    - บันทึกเหตุการณ์ (Incident Log), มาตรการเชิงเทคนิค/องค์กร (Technical & Organizational Measures) ที่ปรับปรุงเพิ่มเติม เช่น Encryption, MFA, Access Control
 
-## 3. จุดเชื่อมโยงกับกฎหมายอื่น
-- หากเป็น **Ransomware / Data Exfiltration** ในหน่วยงานสำคัญ (CII) อาจต้องดำเนินการควบคู่กันทั้ง:
-  1. **DFIR ทางเทคนิค** (หยุดการแพร่กระจาย + เก็บหลักฐาน)
-  2. **แจ้งเหตุตาม พ.ร.บ.ไซเบอร์ (CSA)** ไปยัง สกมช./ThaiCERT
+## 3. จุดเชื่อมโยงระหว่าง PDPA กับเหตุ Ransomware และ AI
+- หากเป็น **Ransomware / Data Exfiltration** ในหน่วยงานสำคัญ (CII) ต้องทำควบคู่กันทั้ง:
+  1. **DFIR ทางเทคนิค** → ดู [Ransomware Incident Response Playbook](../02-dfir-and-blue-team/ransomware-dfir-playbook.md)
+  2. **แจ้งเหตุตาม พ.ร.บ.ไซเบอร์ (CSA)** → ดู [พ.ร.บ. ไซเบอร์ (CSA 2562)](csa-2562-overview.md)
   3. **แจ้งเหตุละเมิดข้อมูลตาม PDPA** ภายใน 72 ชั่วโมง (กรณีมีข้อมูลส่วนบุคคลเกี่ยวข้อง)
+- หากใช้งาน **AI Agent / LLM** กับข้อมูลองค์กร → ดูการป้องกันข้อมูลส่วนบุคคลรั่วไหลที่ [OWASP Top 10 for LLM & AI Governance](../03-ai-security/owasp-llm-governance.md)

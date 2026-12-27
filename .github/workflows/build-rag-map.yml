@@ -1,0 +1,44 @@
+name: Build Dot-to-Dot Knowledge Map & RAG Bundles
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'knowledge/**/*.md'
+      - 'knowledge/build_rag_map.py'
+      - '!knowledge/00-dot-to-dot-map.md'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: moomin-rag-map-sync
+  cancel-in-progress: false
+
+jobs:
+  build-map:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Build Dot-to-Dot Graph Map and RAG Bundles
+        run: python knowledge/build_rag_map.py
+
+      - name: Commit generated map and RAG bundles
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add knowledge/00-dot-to-dot-map.md knowledge_rag_bundles/
+          if ! git diff --cached --quiet; then
+            git commit -m "Auto-update Dot-to-Dot Graph Map and RAG bundles"
+            git pull --rebase origin main
+            git push origin main
+          fi

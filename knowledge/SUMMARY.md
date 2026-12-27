@@ -1,6 +1,7 @@
 # Table of contents
 
 * [ภาพรวม Moomin SEC Knowledge Base](README.md)
+* [แผนที่ความเชื่อมโยง Dot-to-Dot (Auto-Generated Graph)](00-dot-to-dot-map.md)
 
 ## 1. กฎหมายไซเบอร์ไทย (Thai Cyber Law)
 * [ภาพรวมกฎหมายไซเบอร์ไทย](01-thai-cyber-law/README.md)
